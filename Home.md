@@ -1,6 +1,6 @@
 ## Get a taste of the Spirited app:
 **Visit Spirited** (coming soon)
-* MVP List
+* [MVP List](https://github.com/jjmwhite/SpiritedApp/wiki/MVP-List)
 * Schema
 * _Sample state (TK)_
 * _Frontend routes and components (TK)_
