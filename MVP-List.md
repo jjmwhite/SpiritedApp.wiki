@@ -20,4 +20,4 @@
 * Users can filter by region, price, and rating
 * Users can search for a whiskey or distillery by name
 
-## 6. Production README (1 Day: Complete by 8/8/19)
+### 6. Production README (1 Day: Complete by 8/8/19)
