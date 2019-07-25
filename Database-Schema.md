@@ -24,8 +24,9 @@
 | name          	| string    	| not null, unique, indexed 	|
 | description   	| text      	| not null                  	|
 | distillery_id 	| integer   	| not null, indexed         	|
-| release_year  	| integer   	|                           	|
 | age           	| integer   	|                           	|
+| price           	| float   	| not null                    	|
+| release_year  	| integer   	|                           	|
 | photo         	| string    	|                           	|
 
 ### Regions:
