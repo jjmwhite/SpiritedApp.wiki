@@ -14,7 +14,7 @@
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, primary key     	|
 | name        	| string    	| not null, unique, indexed 	|
-| region      	| string    	| not null, indexed         	|
+| region_id    	| integer    	| not null, indexed         	|
 | description 	| text      	| not null                  	|
 
 ### Bottles:
@@ -27,6 +27,12 @@
 | release_year  	| integer   	|                           	|
 | age           	| integer   	|                           	|
 | photo         	| string    	|                           	|
+
+### Regions:
+| column name 	| data type 	| details                   	|
+|-------------	|-----------	|---------------------------	|
+| id          	| integer   	| not null, primary key     	|
+| name        	| string    	| not null, unique, indexed 	|
 
 ### Ratings:
 A joins table to track users' saved bottles, ratings and reviews
