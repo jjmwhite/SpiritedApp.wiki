@@ -4,4 +4,4 @@
 * [Database Schema](https://github.com/jjmwhite/SpiritedApp/wiki/Database-Schema)
 * [Sample State](https://github.com/jjmwhite/SpiritedApp/wiki/Sample-State)
 * [Backend Routes](https://github.com/jjmwhite/SpiritedApp/wiki/Backend-Routes)
-* _Frontend routes and components (TK)_
+* [Frontend Routes/High-level Components](https://github.com/jjmwhite/SpiritedApp/wiki/Frontend-Routes)
