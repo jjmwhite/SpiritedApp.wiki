@@ -22,7 +22,12 @@
 **/profile**
   * `ProfileContainer`
   * `UserBottlesContainer`
-  * `RegionsContainer`
+    * `BottleCard` components for bottles the current user added and/or rated
+  * `RegionsContainer` displaying user's most-reviewed regions (Bonus Feature)
+
+**/bottles**
+  * `BottlesContainer`
+    * index view of `BottleCard`components
 
 **/bottles/:bottleId**
   * `BottleContainer`
@@ -32,9 +37,14 @@
 **/bottles/add_bottle**
   * `BottleForm`
 
+**/bottles/edit_bottle**
+  * `BottleForm` (accessible if current user created bottle)
+
 **/distilleries/:distilleryId**
   * `DistilleryContainer`
   * `BottlesContainer`
+    * `BottleCard` components
 
 **/regions/:regionId/**
   * `BottlesContainer`
+    * `BottleCard` components
