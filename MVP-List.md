@@ -9,7 +9,7 @@
 
 ### 3. Bottles CRUD (2 days: Complete by 8/3/19)
 * Database populated with initial seed bottles, including images
-* Logged in users can add bottles and distilleries not yet in the app
+* Logged in users can add bottles not yet in the app
 
 ### 4. Users Ratings and Reviews (2 days: Complete by 8/5/19)
 * Logged in users can add bottles to their list
