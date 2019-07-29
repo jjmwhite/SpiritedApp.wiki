@@ -17,13 +17,13 @@
 * Logged in users can save bottles to their shelf
 * Logged in users can see the bottles they've rated and reviewed
 
-### 5. Users Ratings and Reviews (2 days: Complete by 8/6/19)
-* Logged in users can add bottles to their list
-* Logged in users can rate and review any whiskey in the app
+### 5. Ratings and Reviews CRUD (2 days: Complete by 8/6/19)
+* Logged in users can create reviews for any whiskey in the app
 * Logged in users can edit and update any of their ratings and reviews
+* Logged in users can remove their reviews
 
 ### 6. Homepage Filtering (2 days: Complete by 8/8/19)
-* Users can navigate and filter by region, price, and distillery
+* Users can navigate and filter by region, distillery, and price
 * Users can search for a whiskey by name
 
 ### 7. Production README (1 Day: Complete by 8/9/19)
