@@ -27,7 +27,7 @@
 | age           	| integer   	|                           	|
 | price           	| float   	| not null                    	|
 | release_year  	| integer   	|                           	|
-| photo         	| string    	|                           	|
+* photos of each bottle linked via ActiveRecord and AWS
 
 ### Regions:
 | column name 	| data type 	| details                   	|
