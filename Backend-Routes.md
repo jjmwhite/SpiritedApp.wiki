@@ -12,6 +12,7 @@
 * `DELETE` SessionController#destroy **/api/session** | logs out a user
 
 ### DISTILLERIES
+* `GET` DistilleriesController#show **/api/distilleries/** | retrieves all distilleries and related info
 * `GET` DistilleriesController#show **/api/distilleries/:distId** | retrieves distillery info, including all its bottle ids
 
 ### BOTTLES
