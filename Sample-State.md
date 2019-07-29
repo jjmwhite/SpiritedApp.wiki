@@ -4,13 +4,13 @@
     users: {
       3: {
         id: 3,
-        username: 'theres_no_e_in_whisky'
+        first_name: 'Scottie'
         email: 'scotsman123@gmail.co.uk'
         shelvedBottles: [5, 6, 11]
       }
       4: {
         id: 4,
-        username: 'iloveislays'
+        first_name: 'Sarah'
         email: 'iloveislays@yahoo.com'
         shelvedBottles: [2, 3]
       }
