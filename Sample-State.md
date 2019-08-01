@@ -20,14 +20,16 @@
       4: {
         id: 4,
         name: 'Lagavulin',
-        regionId: 2
-        description: 'Founded in 1816, Lagavulin is known for it\'s remarkably smooth Islay malts, thanks to a slow distillation process and long barrel rest times.'
+        regionId: 2,
+        description: 'Founded in 1816, Lagavulin is known for it\'s remarkably smooth Islay malts, thanks to a slow distillation process and long barrel rest times.',
+        photoUrl: 'sample.aws.s3.here'
       }
       5: {
         id: 5
         name: 'Macallan'
         regionId: 1
-        description: 'One of the most popular Scotch distilleries in the world, famed for maturing their signature line of whiskies in sherry casks.'
+        description: 'One of the most popular Scotch distilleries in the world, famed for maturing their signature line of whiskies in sherry casks.',
+        photoUrl: 'sample.aws.s3.here'
       }
     }
 
@@ -41,6 +43,7 @@
         price: 69.99
         releaseYear: null,
         avgRating: 4,
+        photoUrl: 'sample.aws.s3.here'
       }
       2: {
         id: 2,
@@ -51,6 +54,7 @@
         price: 58.99
         releaseYear: null,
         avgRating: 3,
+        photoUrl: 'sample.aws.s3.here'
       }
       3: {
         id: 3,
@@ -61,6 +65,7 @@
         price: 650.00,
         releaseYear: 2018,
         avgRating: 5,
+        photoUrl: 'sample.aws.s3.here'
       }
     }
 
