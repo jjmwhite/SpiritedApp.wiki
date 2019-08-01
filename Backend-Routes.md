@@ -31,4 +31,4 @@
 
 ### REGIONS
 (regions are all be predefined - users cannot add regions)
-* `GET` RegionsController#index **/api/regions/:id** | retrieves all the bottle ids in a region
+* `GET` RegionsController#show **/api/regions/:id** | retrieves all the bottle ids in a region
