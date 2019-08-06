@@ -24,7 +24,7 @@
 * `DELETE` BottlesController#destroy **/api/bottles/:bottleId** | deletes a bottle (if current user created it)
 
 ### RATINGS
-* `GET` RatingsController#index **/api/:userId/ratings** | gets all ratings for a bottle
+* `GET` RatingsController#index **/api/:userId/ratings** | gets all ratings for a user
 * `GET` RatingsController#index **/api/bottles/:bottleId/ratings** | gets all ratings for a bottle
 * `POST` RatingsController#create **/api/bottles/:bottleId/ratings** | creates a rating for a bottle
 * `PATCH` RatingsController#update **/api/bottles/:bottleId/ratings** | updates a rating for a bottle
