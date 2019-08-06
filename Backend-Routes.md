@@ -17,17 +17,18 @@
 
 ### BOTTLES
 * `GET` BottlesController#index **/api/bottles** | retrieves all bottles 
+* `GET` BottlesController#index **/api/:userId/bottles** | retrieves all bottles belonging to a user
 * `GET` BottlesController#show **/api/bottles/:bottleId** | retrieves one bottle
 * `POST` BottlesController#create **/api/bottles/:bottleId** | creates a bottle
 * `PATCH` BottlesController#update **/api/bottles/:bottleId** | updates a bottle (if current user created it)
 * `DELETE` BottlesController#destroy **/api/bottles/:bottleId** | deletes a bottle (if current user created it)
 
-### REVIEWS
-* `GET` ReviewsController#index **/api/:userId/ratings** | gets all ratings for a bottle
-* `GET` ReviewsController#index **/api/bottles/:bottleId/ratings** | gets all ratings for a bottle
-* `POST` ReviewsController#create **/api/bottles/:bottleId/ratings** | creates a rating for a bottle
-* `PATCH` ReviewsController#update **/api/bottles/:bottleId/ratings** | updates a rating for a bottle
-* `DELETE` ReviewsController#destroy **/api/bottles/:bottleId/ratings** | updates a rating for a bottle
+### RATINGS
+* `GET` RatingsController#index **/api/:userId/ratings** | gets all ratings for a bottle
+* `GET` RatingsController#index **/api/bottles/:bottleId/ratings** | gets all ratings for a bottle
+* `POST` RatingsController#create **/api/bottles/:bottleId/ratings** | creates a rating for a bottle
+* `PATCH` RatingsController#update **/api/bottles/:bottleId/ratings** | updates a rating for a bottle
+* `DELETE` RatingsController#destroy **/api/bottles/:bottleId/ratings** | updates a rating for a bottle
 
 ### REGIONS
 (regions are all be predefined - users cannot add regions)
