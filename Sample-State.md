@@ -14,24 +14,7 @@
         email: 'iloveislays@yahoo.com'
         shelvedBottles: [2, 3]
       }
-    }
-
-    distilleries: {
-      4: {
-        id: 4,
-        name: 'Lagavulin',
-        regionId: 2,
-        description: 'Founded in 1816, Lagavulin is known for it\'s remarkably smooth Islay malts, thanks to a slow distillation process and long barrel rest times.',
-        photoUrl: 'sample.aws.s3.here'
-      }
-      5: {
-        id: 5
-        name: 'Macallan'
-        regionId: 1
-        description: 'One of the most popular Scotch distilleries in the world, famed for maturing their signature line of whiskies in sherry casks.',
-        photoUrl: 'sample.aws.s3.here'
-      }
-    }
+    },
 
     bottles: {
       1: {
@@ -48,7 +31,7 @@
       2: {
         id: 2,
         name: 'Macallan 12'
-        description: 'Bright caramel, fig and vanilla notes. The Macallan's flagship whisky is justly famous and a perfect 'introduction' for new scotch drinkers.'
+        description: 'Bright caramel, fig and vanilla notes. The Macallan's flagship whisky is justly famous and a perfect introduction for new scotch drinkers.'
         distilleryId: 5,
         age: 12,
         price: 58.99
@@ -67,7 +50,24 @@
         avgRating: 5,
         photoUrl: 'sample.aws.s3.here'
       }
-    }
+    },
+
+    distilleries: {
+      4: {
+        id: 4,
+        name: 'Lagavulin',
+        regionId: 2,
+        description: 'Founded in 1816, Lagavulin is known for it\'s remarkably smooth Islay malts, thanks to a slow distillation process and long barrel rest times.',
+        photoUrl: 'sample.aws.s3.here'
+      }
+      5: {
+        id: 5
+        name: 'Macallan'
+        regionId: 1
+        description: 'One of the most popular Scotch distilleries in the world, famed for maturing their signature line of whiskies in sherry casks.',
+        photoUrl: 'sample.aws.s3.here'
+      }
+    },
 
     regions: {
       1: {
@@ -80,7 +80,7 @@
         name: Islay,
         distilleryIds: [2, 3, 4]
       }
-    }
+    },
 
     ratings: {
       1: {
@@ -96,17 +96,22 @@
         review: 'A scotch cabinet staple -- I keep it around for visitors so I don't have to share the *really* good stuff.'
       }
     }
-
-  }
+  },
 
   ui: {
-    loading: true/false
-  }
+    sessionModal: true/false,
+    search: { 
+      1: {id: 1, name: 'Lagavulin 16'}, 
+      3: {id: 3, name: 'Laphroaig 10'} 
+    }
+  },
 
   errors: {
-    login: ['Invalid username or password']
-
-  }
+    session: ['Invalid username or password'],
+    bottles,
+    ratings,
+    search
+  },
 
   session: {
     currentUserId: 17
