@@ -1,50 +1,39 @@
 ## HTML
 * `Root`
   * `App`
-    * `Search/Greeting Bar`
-    * `Nav Bar`
+    * `Search/Greeting Bar` (includes session forms)
+    * `Nav Bar` (bonus feature with dropdowns)
     * `<Root Component>`
     * `Footer`
 
 ## Components to be rendered in Root Component area:
 
 **/**
-  * Hero Image 
-  * `SliderWindow` components
-    * `BottleCard` components (2-4 depending on window size)
+  * `BottlesContainer`
+    * index view of `BottleCard` components
 
-**/signup**
-  * `SessionForm`
-  
-**/login**
-  * `SessionForm`
-
-**/profile**
+**/:userId/profile**
   * `ProfileContainer`
   * `UserBottlesContainer`
     * `BottleCard` components for bottles the current user added and/or rated
   * `RegionsContainer` displaying user's most-reviewed regions (Bonus Feature)
-
-**/bottles**
-  * `BottlesContainer`
-    * index view of `BottleCard`components
 
 **/bottles/:bottleId**
   * `BottleContainer`
   * `ReviewsContainer`
   * `ReviewForm`
 
-**/bottles/add_bottle**
+**/bottles/create**
   * `BottleForm`
 
-**/bottles/edit_bottle**
+**/bottles/:bottleId/edit**
   * `BottleForm` (accessible if current user created bottle)
 
-**/distilleries/:distilleryId**
+**/distilleries/:distilleryId** (bonus feature)
   * `DistilleryContainer`
   * `BottlesContainer`
     * `BottleCard` components
 
-**/regions/:regionId/**
+**/regions/:regionId/** (bonus feature)
   * `BottlesContainer`
     * `BottleCard` components
