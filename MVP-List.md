@@ -5,7 +5,7 @@
 ### 2. User Authentication (1.5 days: Complete by 8/1/19)
 * Users can sign up, login and log out
 * A demo login will be available 
-* Non-logged in users can see slash page but can't review bottles
+* Non-logged in users can see the homepage and bottle pages, but can't add or review bottles
 
 ### 3. Bottles CRUD (2 days: Complete by 8/3/19)
 * Database populated with initial seed bottles, including images
@@ -14,7 +14,6 @@
 * Logged in users can remove bottles they added to the app
 
 ### 4. User profile (1 Day: Complete by 8/4/19)
-* Logged in users can save bottles to their shelf
 * Logged in users can see the bottles they've rated and reviewed
 
 ### 5. Ratings and Reviews CRUD (2 days: Complete by 8/6/19)
@@ -23,7 +22,6 @@
 * Logged in users can remove their reviews
 
 ### 6. Homepage Filtering (2 days: Complete by 8/8/19)
-* Users can navigate and filter by region, distillery, and price
 * Users can search for a whiskey by name
 
 ### 7. Production README (1 Day: Complete by 8/9/19)
